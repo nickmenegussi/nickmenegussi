@@ -1,127 +1,125 @@
 <div align="center">
-  <img src="https://media.tenor.com/GfSX-u7VGM4AAAAM/coding.gif" alt="Coding" width="350" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=170&section=header&text=Nicolas%20Menegussi%20Ramos&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20TypeScript%20%E2%80%A2%20React%20%E2%80%A2%20Node.js%20%E2%80%A2%20Java&descSize=16&descAlignY=60&descColor=8B949E" alt="Header Banner" />
 </div>
-
-<h1 align="center">👋 Nicolas Menegussi Ramos</h1>
-<h3 align="center">Full Stack Developer | TypeScript • React • Node.js • C# • Flutter</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nickmenegussi&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-</p>
 
 <div align="center">
   <a href="https://linkedin.com/in/nicolas-menegussi-85b933293" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="https://medium.com/@nicolasmramos09" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+    <img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=FFFFFF" alt="Medium" />
   </a>
   <a href="mailto:nicolasmramos09@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </div>
 
----
+<br />
 
-## 🎯 About Me
+### About
 
-I'm a passionate Full Stack Developer from **Brazil** 🇧🇷 with a strong foundation in building scalable web applications. I combine clean code, modern technologies, and best practices to create solutions that make a real impact.
+Full Stack Developer based in **Brazil**, focused on building web applications, REST APIs, and responsive interfaces from database design to deployment.
 
-- **Currently Working On:** CEO (Centro Espírita Online) - Spiritual community management platform
-- **Learning:** React Native, Cloud Architecture & DevOps
-- **Expertise:** JavaScript, TypeScript, React, Node.js, C#, Flutter, Python, Java
-- **Focus:** Full Stack Development, API Design, Database Architecture, Web Solutions
-- **Blog:** [Medium](https://medium.com/@nicolasmramos09) - Sharing development insights
-- **Location:** Brazil 🌎
+- **Currently Building:** **CEO (Centro Espírita Online)** — community management platform with scheduling, PWA support, and real-time features
+- **Core Stack:** TypeScript, React, Angular, Node.js, Java (Spring Boot), and PostgreSQL
+- **Engineering Practices:** Automated testing, auth/security flows, Docker containers, and modular UI architecture
+- **Writing:** Technical notes and articles on [Medium](https://medium.com/@nicolasmramos09)
 
 ---
 
-## 🏆 Featured Projects
+### Featured Projects
 
-| Project | Tech Stack | Description |
-|---------|-----------|-------------|
-| **CEO - Centro Espírita Online** | TypeScript, React, Node.js, PostgreSQL | Spiritual community platform with real-time features |
-| **Dishes Restaurant** | TypeScript, React | Restaurant management system with modern UI |
-| **API Controle de Estoque** | C#, .NET, SQL Server | Enterprise inventory management REST API |
-| **Forum Platform** | JavaScript, Node.js, Express | Scalable forum with authentication |
-| **Chat Online** | JavaScript, WebSocket, Node.js | Real-time messaging application |
-| **Landing Page SEGD** | TypeScript, React, Tailwind CSS | Professional landing page |
-
----
-
-## 💻 Tech Stack
-
-### 🎨 Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-
-### 🗄️ Databases & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/nickmenegussi/Projeto2025">CEO — Centro Espírita Online</a></strong><br />
+      <sub><code>TypeScript</code> <code>React</code> <code>Node.js</code> <code>PostgreSQL</code></sub><br /><br />
+      Community management platform with calendar scheduling, role-based access, and installable PWA frontend.
+    </td>
+    <td width="50%" valign="top">
+      <strong>API Controle de Estoque</strong><br />
+      <sub><code>C#</code> <code>.NET</code> <code>SQL Server</code></sub><br /><br />
+      Inventory management REST API with domain validation, transactional stock control, and layered structure.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Real-Time Chat &amp; Forum</strong><br />
+      <sub><code>TypeScript</code> <code>Node.js</code> <code>WebSockets</code> <code>Express</code></sub><br /><br />
+      Real-time messaging and forum platform with authentication, persistent history, and room management.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Dishes Restaurant</strong><br />
+      <sub><code>TypeScript</code> <code>React</code> <code>Tailwind CSS</code></sub><br /><br />
+      Restaurant management interface built with reusable components, responsive layout, and API integration.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📊 GitHub Stats
+### Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <strong>Frontend &amp; Mobile</strong><br /><br />
+      <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Angular-0D1117?style=flat-square&logo=angular&logoColor=DD0031" alt="Angular" /><br />
+      <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /><br />
+      <img src="https://img.shields.io/badge/React_Native-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" /><br />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <strong>Backend &amp; APIs</strong><br /><br />
+      <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" /><br />
+      <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /><br />
+      <img src="https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=csharp&logoColor=239120" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET-0D1117?style=flat-square&logo=dotnet&logoColor=512BD4" alt=".NET" /><br />
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+    </td>
+    <td align="center" width="33%" valign="top">
+      <strong>Data &amp; DevOps</strong><br /><br />
+      <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" /><br />
+      <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" alt="Git" /><br />
+      <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /><br />
+      <img src="https://img.shields.io/badge/SonarQube-0D1117?style=flat-square&logo=sonarqube&logoColor=4E9BCD" alt="SonarQube" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Analytics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nickmenegussi&layout=compact&langs_count=8&theme=dark&hide_border=true" alt="Top Languages" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nickmenegussi&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=nickmenegussi&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nickmenegussi&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=nickmenegussi&theme=dark&hide_border=true" alt="GitHub Streak" />
+  <img width="96%" src="https://github-readme-streak-stats.herokuapp.com/?user=nickmenegussi&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </div>
 
----
-
-## 🚀 What I'm Working On
-
-- 🔨 Building scalable Full Stack applications
-- 📱 Mastering React Native for mobile development
-- 🏗️ Exploring cloud architecture patterns
-- 📚 Creating technical content on Medium
-- 🔍 Improving code quality and testing practices
-
----
-
-## 🎓 My Approach
-
-I believe in:
-- ✅ Writing clean, maintainable code
-- ✅ Following best practices and design patterns
-- ✅ Continuous learning and growth
-- ✅ Collaboration and knowledge sharing
-- ✅ Building solutions that create real impact
-
----
+<br />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nickmenegussi/nickmenegussi/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nickmenegussi/nickmenegussi/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nickmenegussi/nickmenegussi/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nickmenegussi/nickmenegussi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nickmenegussi/nickmenegussi/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/nickmenegussi/nickmenegussi/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
 
----
+<br />
 
 <div align="center">
-  <p><strong>💡 If you find my work interesting, feel free to star some projects and connect with me! 🚀</strong></p>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=90&section=footer" alt="Footer Banner" />
 </div>
