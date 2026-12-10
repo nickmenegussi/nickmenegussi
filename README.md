@@ -77,7 +77,7 @@ Full Stack Developer based in **Brazil**, focused on building web applications, 
       <strong>Backend &amp; APIs</strong><br /><br />
       <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
       <img src="https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" /><br />
-      <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+      <img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0VEOEIwMCIgZD0iTTIgOGgxNXY2YTUgNSAwIDAgMS01IDVIN2E1IDUgMCAwIDEtNS01Vjh6bTE1IDJoMmEzIDMgMCAwIDEgMCA2aC0ydi0yaDJhMSAxIDAgMCAwIDAtMmgtMnYtMnoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiNFRDhCMDAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNyAyYzEgMS41LTEgMi41IDAgNG01LTRjMSAxLjUtMSAyLjUgMCA0Ii8%2BPC9zdmc%2B" alt="Java" />
       <img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /><br />
       <img src="https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=csharp&logoColor=239120" alt="C#" />
       <img src="https://img.shields.io/badge/.NET-0D1117?style=flat-square&logo=dotnet&logoColor=512BD4" alt=".NET" /><br />
